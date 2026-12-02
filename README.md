@@ -18,12 +18,12 @@ WarThunder-Flight-Assistant
 2. **60+ FPS 透明雙版本航空 HUD (`flight_hud.py`)**
    - 無邊框全透明滑鼠穿透設計，航空螢光綠高對比描邊，支援俯仰梯（Pitch Ladder）與滾動高度/空速尺規。
    - 辨識機型時代並切換數據：**二戰螺旋槳版**（槳距、進氣壓力、油水溫過熱警告）vs **現代噴射機版**（後燃器狀態、角速度、剩餘燃油時間）。
-   - 60fps有簡單使用插偵，讀取port8111速度本身沒辦法跑到60fps，但看著爽也很重要:D。
+   - 60fps有簡單使用插偵，讀取port8111速度本身沒辦法跑到60fps，但看著爽也很重要。
 3. **獨立戰術小地圖 (`tactical_map.py`)**
    - 支援自由縮放、航向預測向量線與自動戰區網格報位（Grid Callout）。
 4. **戰局黑盒子自動錄影器 (`wt_blackbox.py`)**
    - 採用 Windows Graphics Capture (WGC) GPU 背景擷取，自動偵測起飛與陣亡/墜毀，保存過去 3 分鐘的 1080p 30fps畫面與同步遙測數據（`.mp4` + `.json`）。
-   - 畫質偵率再調高會把你各位的硬碟幹碎:D。
+   - 畫質偵率再調高會把你各位的硬碟幹碎。
 5. **離線復盤分析器 (`wt_replay_viewer.py`)**
    - 載入黑盒子錄影進行賽後復盤，即時繪製比能（Specific Energy \(E_s\)）變化曲線、過載（G-Load）與周邊威脅距離分析。
 
@@ -68,7 +68,7 @@ python wt_blackbox.py
    - **Input（輸入）**：選擇 `UDP over network`（點擊右側小槌子圖示，確認 Port 為 `4242`）
    - **Output（輸出）**：選擇 `freetrack 2.0 Enhanced`
    - **Filter（濾波）**：建議選擇 `Accela`
-2. 點擊 **Options（選項）** → **Shortcuts（快捷鍵）**，設定一組順手的 **Center（視角歸零）** 熱鍵（例如 `F12`）。
+2. 點擊 **Options（選項）** → **Shortcuts（快捷鍵）**，設定一組 **Center（視角歸零）** 熱鍵（例如 `C`）。
 3. 點擊 **Start**（之後啟動 `WT_Head_Tracker.exe` 時會自動開啟 OpenTrack）。
 
 ---
