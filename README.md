@@ -90,10 +90,17 @@ python wt_blackbox.py
 本專案原始碼採用MIT License開源釋出。
 本專案為玩家社群開發之獨立開源輔助工具，與 Gaijin Entertainment 無任何官方關聯。所有功能均基於官方公開之本機網頁遙測埠與標準螢幕擷取介面，嚴格遵守遊戲公平性規範。
 
-## 文獻
+## 參考文獻與開源技術致謝 | References & Acknowledgments
 
-[![License: MIT](https://shields.io)](LICENSE)
-[![Python 3.10+](https://shields.io)](https://python.org)
-[![Platform: Windows](https://shields.io)]()
-[![Anti-Cheat Safe](https://shields.io)](#安全與合規聲明--anti-cheat-compliance)
+本專案之架構設計與實作參考並感謝以下開源專案與官方技術文件：
 
+1. **War Thunder Localhost Web Map & Telemetry API**
+   - 《戰爭雷霆》官方內建之本機即時遙測與戰術地圖 HTTP 介面（`http://localhost:8111/`），提供飛行物理狀態（`/state`）、座艙儀表（`/indicators`）與戰術地圖物件（`/map_obj.json`）。
+2. **Google MediaPipe Face Landmarker**
+   - 採用 [Google MediaPipe](https://developers.google.com/edge/mediapipe/solutions) 臉部網格與 3D 姿態轉換矩陣（Facial Transformation Matrix）技術進行即時 6DoF 頭部追蹤解算（Apache License 2.0）。
+3. **OpenTrack Head Tracking Software**
+   - 透過標準 UDP 網路協定（Port 4242）與開源頭部追蹤軟體 [OpenTrack](https://github.com/opentrack/opentrack) 對接，並經由 `freetrack 2.0 Enhanced` 協定輸入至遊戲（GPLv3 License）。
+4. **Windows Graphics Capture (WGC) & OpenCV**
+   - 採用 Windows 10/11 原生視窗擷取 API 與 [OpenCV](https://opencv.org) 實現低延遲背景畫面錄製與離線復盤視覺化分析（Apache License 2.0）。
+
+---
